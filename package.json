@@ -30,7 +30,7 @@
     "react-dom": "^19.3.1",
     "react-ga4": "^3.0.1",
     "react-i18next": "^17.1.9",
-    "react-router-dom": "^7.18.4",
+    "react-router-dom": "^7.18.7",
     "typescript": "~6.0.3"
   },
   "devDependencies": {
